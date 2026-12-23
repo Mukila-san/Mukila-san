@@ -41,7 +41,7 @@ Meu objetivo é evoluir constantemente como desenvolvedor, participar de projeto
 ## 🌐 Onde me encontrar
 
 - 💼 LinkedIn: [Meu LinkedIn](https://www.linkedin.com/in/samuel-cecilio-8ab8493a7)
-- 🐙 GitHub: [Meus repositórios]([https://github.com/](https://github.com/Mukila-san?tab=repositories))
+- 🐙 GitHub: [Meus repositórios](https://github.com/Mukila-san?tab=repositories)
 - 📧 E-mail: ceciliosamuel08@gmail.com
 
 ---
