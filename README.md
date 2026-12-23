@@ -1,8 +1,8 @@
 # Olá! Eu sou Samuel 👋
 
-### 💻 Estudante de Engenharia de Software | Técnico em Informática
+### 💻 Estudante de Engenharia de Software & Desenvolvimento de Sistemas | Técnico em Informática
 
-Sou formado em Técnico em Informática pelo Instituto Federal de Brasília (IFB) e atualmente curso Engenharia de Software na UDF.
+Sou formado em Técnico em Informática pelo Instituto Federal de Brasília (IFB), atualmente curso Engenharia de Software na UDF e Desenvolvimento de Sistemas no IFB.
 
 Minha trajetória na tecnologia começou com a formação técnica, onde desenvolvi conhecimentos em informática, programação, banco de dados e desenvolvimento de sistemas. Atualmente, busco aprofundar meus conhecimentos em Engenharia de Software, aprimorando minhas habilidades em desenvolvimento, lógica de programação e construção de soluções tecnológicas.
 
